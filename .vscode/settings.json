@@ -1,0 +1,13 @@
+{
+  "search.exclude": {
+    "**/.gradle": true,
+    "**/build": true,
+    "**/.idea": true
+  },
+  "files.watcherExclude": {
+    "**/.gradle/**": true,
+    "**/build/**": true
+  },
+  "editor.formatOnSave": true,
+  "editor.minimap.enabled": false
+}

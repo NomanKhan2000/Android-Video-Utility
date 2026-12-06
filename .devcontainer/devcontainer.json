@@ -1,0 +1,22 @@
+
+{
+  "name": "Android Video Utility",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "fwcd.kotlin",
+        "vscjava.vscode-gradle",
+        "AndroidGradleTools.android-ide-extension"
+      ]
+    }
+  }
+}
